@@ -1,0 +1,8 @@
+Flask
+Flask-SQLAlchemy
+PyMySQL
+joblib
+scikit-learn
+pandas
+torch
+numpy
